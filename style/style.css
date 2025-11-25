@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f4e4bd;
+}
+
+header {
+    width: 100%;
+    height: 180px;
+    background-color: #f4e4bd !important;
+    position: fixed !important;
+    z-index: 9999;
+    float: left;
+    top: 0;
+}
+
+nav {
+    width: 100%;
+    height: auto;
+    background-color: #f3d98e;
+    position: relative;
+    float: left;
+    font-family: Satoshi Variable Black;
+}
+
+.navitem {
+    color: #f18c21;
+}
+
+nav ul li {
+    display: inline;
+    list-style: none;
+}
+
+nav ul li a {
+    color: aliceblue;
+    font-size: 1.5em;
+    padding-left: 100px;
+    line-height: 80px;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #f18c21;
+}
+
+#container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.newspaper {
+    column-count: 3;
+    font-family: Chillax Medium;
+    margin-right: 5%;
+    margin-left: 10%;
+    margin-top: 5%;
+}
+
+section {
+    height: auto;
+    padding: 25px;
+    margin-bottom: 15px;
+}
+
+#sobre,
+#trabalhos,
+#contatos,
+footer {
+    width: 100%;
+    position: relative;
+    float: left;
+}
+
+#sobre {
+    background-color: #e26887;
+}
+
+#foto {
+    width: 27%;
+    height: auto;
+    position: relative;
+    float: left;
+    margin-right: 2%;
+}
+
+#text {
+    width: 70%;
+    height: auto;
+    position: relative;
+    float: left;
+}
+
+#trabalhos {
+    background-color: #b4b534;
+}
+
+#contatos {
+    background-color: #7299c8;
+}
+
+h1 {
+    color: #f18c21;
+    font-family: Satoshi Variable Black;
+    font-size: 40px;
+}
+h5{
+    color: #e26887;
+    font-family: Satoshi Variable Black;
+    font-size: 30px;
+}
+
+.offwhite {
+    font-size: 30px;
+    color: #f3d98e;
+    font-family: Chillax Medium;
+}
+.preto{
+    font-size: 20px;
+    color: black;
+    font-family: Chillax Medium;
+}
+
+.azul{
+    font-size: 18px;
+    color: #e4c053;
+    font-family: Chillax Medium;
+}
+.laranja {
+    color: #f18c21;
+    font-family: Chillax Medium;
+    font-size: 20px;
+}
+
+/*Sobrescrver*/
+.navbar-light .navbar-nav .nav-link.active,
+.navbar-light .navbar-nav .show>.nav-link {
+    color: #f18c21 !important;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #f18c21;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+    color: #e26887 !important;
+}
+
+#carouselExampleControls {
+    margin-top: 269px;
+    position: relative;
+    float: left;
+}
+
+.bg-light {
+    background-color: #f3d98e !important;
+}
+
+footer {
+    height: auto;
+    background-color: #f4e4bd(255, 238, 0);
+}
+
+ul {
+    color: #7299c8;
+}
